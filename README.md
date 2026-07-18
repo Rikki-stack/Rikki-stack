@@ -1,4 +1,4 @@
-# Hey, I'm John James Cruz 👋
+# Hey, I'm Justin Allen Cruz 👋
 
 > Full-Stack Developer • Automation Developer • IT Graduate from the University of Santo Tomas 🇵🇭
 
