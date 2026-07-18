@@ -96,8 +96,8 @@ Developed during my internship as an Automation Developer.
 
 ---
 
-### 🎓 CICS Track Batch
-A web application that simplifies student tracking and management.
+### 🎓 CICS Learning Commons Reservation system
+A web-based facility reservation system for managing Learning Commons room bookings, schedules, and reservation requests.
 
 - React
 - Node.js
