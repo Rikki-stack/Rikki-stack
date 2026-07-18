@@ -22,30 +22,38 @@ Most of my projects revolve around creating tools that make people's work easier
 
 ## 🛠 Tech Stack
 
+## 🛠 Tech Stack
+
 ### Languages
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C%23](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Frontend
-React • Flutter • Vite • HTML • CSS
+React • Flutter • Vite • HTML • CSS • Tailwind CSS
 
 ### Backend
-Node.js • Express • REST APIs • Electron
+Node.js • Express • RESTful APIs • Electron • Zod
 
-### Database
+### Databases & ORM
 PostgreSQL • SQLite • Supabase • Prisma ORM
 
 ### DevOps & Cloud
-Docker • Cloudflare • Git • GitHub
+Docker • Cloudflare Tunnel • Git • GitHub • Azure
 
 ### Automation & AI
-n8n • OpenAI API • Claude API • Webhooks • Google Sheets API
+n8n • OpenAI API • Claude API • Google Sheets API • Webhooks
 
-### IoT
+### Embedded & IoT
 Raspberry Pi • LoRaWAN • TensorFlow Lite • Edge Impulse
+
+### Architecture & Practices
+Layered Architecture • REST APIs • JWT Authentication • RBAC • Agile • SDLC
 
 ---
 
